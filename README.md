@@ -44,9 +44,7 @@ Reduce missed event registrations by providing students with a centralized platf
 ## PROJECT STRUCTURE
 
 CampusEvent-Business-Analysis-Case-Study/
-
 ├── CampusEvent_Business_Analysis_Case_Study.pdf
-
 └── README.md
 
 ## DOCUMENTATION
@@ -60,16 +58,17 @@ The report covers the problem statement, stakeholder analysis, project scope, bu
 ## SKILLS DEMONSTRATED
 
 - Business Analysis
-- Requirements Analysis
 - Stakeholder Analysis
-- Process Analysis
+- Requirements Gathering and Analysis
+- Business Requirements Documentation
+- Functional and Non-Functional Requirements
 - User Story Development
 - Acceptance Criteria
-- Business Requirements Documentation
-- Business Rules
+- Business Rules Definition
+- As-Is and To-Be Process Analysis
 - KPI Definition
 - Wireframing
-
+  
 ## CONCLUSION
 
 This case study demonstrates the application of Business Analysis techniques to identify a real-world problem, understand stakeholder needs, define requirements, analyze business processes, and propose a structured solution.
