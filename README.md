@@ -1,6 +1,6 @@
-**CAMPUSEVENT: COLLEGE EVENT NOTIFICATION AND REGISTRATION SYSTEM**
+# CAMPUSEVENT: COLLEGE EVENT NOTIFICATION AND REGISTRATION SYSTEM
 
-**PROJECT OVERVIEW**
+## PROJECT OVERVIEW
 
 CampusEvent is a Business Analysis Case Study focused on improving college event communication and registration.
 
@@ -8,92 +8,68 @@ The project addresses the problem of scattered event information across WhatsApp
 
 The proposed solution provides a centralized system where students can discover events, receive notifications, view event details, and register for events.
 
-**PROJECT DETAILS**
+## PROJECT DETAILS
 
-• Project Type: Business Analysis Case Study
+- **Project Type:** Business Analysis Case Study
+- **Domain:** Education and College Management
+- **Role:** Business Analyst
 
-• Domain: Education and College Management
-
-• Role: Business Analyst
-
-**BUSINESS PROBLEM**
+## BUSINESS PROBLEM
 
 Students may miss college events because information is shared through multiple communication channels.
 
 The proposed system aims to centralize event information, improve notifications, reduce missed registration deadlines, and simplify event management.
 
-**BUSINESS ANALYSIS COVERAGE**
+## BUSINESS ANALYSIS COVERAGE
 
-• Problem Statement and Business Objectives
+- Problem Statement and Business Objectives
+- Stakeholder Analysis
+- Scope Definition
+- As-Is and To-Be Process Analysis
+- Business Requirements
+- Functional and Non-Functional Requirements
+- User Stories
+- Acceptance Criteria
+- Business Rules
+- Use Cases
+- Process Flow
+- Key Performance Indicators (KPIs)
+- Wireframes
+- Expected Business Benefits
 
-• Stakeholder Analysis
+## KEY BUSINESS GOAL
 
-• Scope Definition
-
-• As Is and To Be Process Analysis
-
-• Business Requirements
-
-• Functional and Non Functional Requirements
-
-• User Stories
-
-• Acceptance Criteria
-
-• Business Rules
-
-• Use Cases
-
-• Process Flow
-
-• KPIs
-
-• Wireframes
-
-• Expected Business Benefits
-
-**KEY BUSINESS GOAL**
-
-Reduce missed event registration by providing students with a centralized platform for discovering events, receiving timely notifications, and completing registrations.
+Reduce missed event registrations by providing students with a centralized platform for discovering events, receiving timely notifications, and completing registrations.
 
 ## PROJECT STRUCTURE
 
 CampusEvent-Business-Analysis-Case-Study/
 
-├── CampusEvent_Business_Analysis_Case_Study.docx
+├── CampusEvent_Business_Analysis_Case_Study.pdf
 
 └── README.md
 
 ## DOCUMENTATION
 
-The complete Business Analysis Case Study is available in the Word document:
+The complete Business Analysis Case Study is available below:
 
-[CampusEvent Business Analysis Case Study](CampusEvent_Business_Analysis_Case_Study.docx)
+[View CampusEvent Business Analysis Case Study (PDF)](CampusEvent_Business_Analysis_Case_Study.pdf)
 
-The document covers stakeholder analysis, business requirements, functional and non-functional requirements, process flows, user stories, acceptance criteria, business rules, KPIs, wireframes, and the proposed solution.
+The report covers the problem statement, stakeholder analysis, project scope, business requirements, functional and non-functional requirements, process analysis, user stories, acceptance criteria, business rules, use cases, KPIs, wireframes, and expected business benefits.
 
-**SKILLS DEMONSTRATED**
+## SKILLS DEMONSTRATED
 
-• Business Analysis
+- Business Analysis
+- Requirements Analysis
+- Stakeholder Analysis
+- Process Analysis
+- User Story Development
+- Acceptance Criteria
+- Business Requirements Documentation
+- Business Rules
+- KPI Definition
+- Wireframing
 
-• Requirements Analysis
+## CONCLUSION
 
-• Stakeholder Analysis
-
-• Process Analysis
-
-• User Story Development
-
-• Acceptance Criteria
-
-• Business Requirements Documentation
-
-• Business Rules
-
-• KPI Definition
-
-• Wireframing
-
-**CONCLUSION**
-
-This case study demonstrates the application of Business Analysis techniques to identify a real world problem, understand stakeholder needs, define requirements, analyze business processes, and propose a structured solution.
+This case study demonstrates the application of Business Analysis techniques to identify a real-world problem, understand stakeholder needs, define requirements, analyze business processes, and propose a structured solution.
