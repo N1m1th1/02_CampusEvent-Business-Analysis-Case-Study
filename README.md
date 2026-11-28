@@ -56,23 +56,21 @@ The proposed system aims to centralize event information, improve notifications,
 
 Reduce missed event registration by providing students with a centralized platform for discovering events, receiving timely notifications, and completing registrations.
 
-**PROJECT STRUCTURE**
+## PROJECT STRUCTURE
 
-CampusEvent-Business-Analysis-Case-Study
+CampusEvent-Business-Analysis-Case-Study/
 
-├── docs/
-
-│   └── CampusEvent_Business_Analysis_Case_Study.pdf
-
-│
+├── CampusEvent_Business_Analysis_Case_Study.docx
 
 └── README.md
 
-**DOCUMENTATION**
+## DOCUMENTATION
 
-The complete Business Analysis Case Study is available in the PDF report.
+The complete Business Analysis Case Study is available in the Word document:
 
-The PDF contains the detailed analysis, requirements, process flows, user stories, acceptance criteria, business rules, KPIs, wireframes, and proposed solution.
+[CampusEvent Business Analysis Case Study](CampusEvent_Business_Analysis_Case_Study.docx)
+
+The document covers stakeholder analysis, business requirements, functional and non-functional requirements, process flows, user stories, acceptance criteria, business rules, KPIs, wireframes, and the proposed solution.
 
 **SKILLS DEMONSTRATED**
 
